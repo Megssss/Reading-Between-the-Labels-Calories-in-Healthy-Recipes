@@ -1,6 +1,6 @@
-# Reading Between the Labels
+# Reading Between the Labels: Calories in “Healthy” Recipes
 
-**Meghana Chittineni · DSC 80 Final Project**
+**Meghana Chittineni | DSC 80 Final Project**
 
 ## Introduction
 
@@ -60,7 +60,7 @@ So, I retain these observations to avoid introducing bias through arbitrary remo
 ### Univariate Analysis
 #### Distribution of Calories
 
-<iframe src="calories-distribution.html" width="100%" height="470" style="border:0;" title="Distribution of Calories per Serving"></iframe>
+<iframe src="assets/calories-distribution.html" width="800" height="600" frameborder="0" title="Distribution of Calories per Serving"></iframe>
 
 As we can see, the distribution of calories per serving is unimodal on the logarithmic scale . It has a peak around 300–400 calories, with the median at 305.4 calories, and the middle 50% of recipes containing approximately 171–499 calories per serving.
 
@@ -68,7 +68,7 @@ The original calorie distribution is however, heavily right-skewed. Using a loga
 
 #### Distribution of the Healthy Tag
 
-<iframe src="healthy-tag-distribution.html" width="100%" height="470" style="border:0;" title="How Common Is the Healthy Tag?"></iframe>
+<iframe src="assets/healthy-tag-distribution.html" width="800" height="600" frameborder="0" title="How Common Is the Healthy Tag?"></iframe>
 
 Through this plot, we can see that only 16.4% of recipes are tagged as healthy, whereas 83.6% of them don't have that tag. So, recipes without the healthy tag are approximately 5 times more common than those that have healthy tags. 
 
@@ -77,7 +77,7 @@ Since the two groups differ considerably in size, comparing raw recipe counts in
 ### Bivariate Analysis
 #### Calorie Distribution by Healthy Tag
 
-<iframe src="healthy-calories-hist.html" width="100%" height="470" style="border:0;" title="Do 'Healthy' Recipes Actually Have Fewer Calories?"></iframe>
+<iframe src="assets/healthy-calories-hist.html" width="800" height="600" frameborder="0" title="Do 'Healthy' Recipes Actually Have Fewer Calories?"></iframe>
 
 The calorie distribution of recipes tagged as healthy is shifted to the left relative to that of recipes without the tag. Healthy-tagged recipes have a median of approximately 246 calories per serving, compared to 320 calories for recipes without the tag, which is a difference of about 23%.
 
@@ -85,7 +85,7 @@ However, there is substantial overlap between the two distributions, suggesting 
 
 #### Relationship Between Number of Ingredients and Calories
 
-<iframe src="ingredients-calories.html" width="100%" height="470" style="border:0;" title="Median Calories by Number of Ingredients"></iframe>
+<iframe src="assets/ingredients-calories.html" width="800" height="600" frameborder="0" title="Median Calories by Number of Ingredients"></iframe>
 
 With the plot, we can see that there is a clear positive relationship between the number of ingredients in a recipe and its median calorie content. This evidences that recipes with more ingredients generally tend to contain more calories. 
 
@@ -133,7 +133,7 @@ So, we're investigating whether the missingness of 'avg_rating' depends on minut
 - **Alternative hypothesis**: The distributions of cooking times differ between the two groups.
 - **Test statistic**: Absolute difference in median cooking times. We use the median because cooking times may contain extreme values.
 
-<iframe src="missingness-minutes.html" width="100%" height="470" style="border:0;" title="Missingness of Average Rating vs. Cooking Time"></iframe>
+<iframe src="assets/missingness-minutes.html" width="800" height="600" frameborder="0" title="Missingness of Average Rating vs. Cooking Time"></iframe>
 
 **Significance level:** 0.05.
 
@@ -155,7 +155,7 @@ I also investigate whether the missingness of `avg_rating` depends on the total 
 
 **Significance level:** 0.05.
 
-<iframe src="missingness-fat.html" width="100%" height="470" style="border:0;" title="Missingness of Average Rating vs. Total Fat"></iframe>
+<iframe src="assets/missingness-fat.html" width="800" height="600" frameborder="0" title="Missingness of Average Rating vs. Total Fat"></iframe>
 
 The observed difference in median total fat PDV is 1 percentage point. Of the 1,000 permutations performed, 393 produced a test statistic at least as large as the observed statistic, resulting in an empirical p-value of 0.393.
 
@@ -182,7 +182,7 @@ I chose the median instead of the mean because the calorie distribution is heavi
 
 **Significance level:** 0.05.
 
-<iframe src="perm-test-healthy.html" width="100%" height="470" style="border:0;" title="Permutation Test: Difference in Median Calories (Healthy − Not)"></iframe>
+<iframe src="assets/perm-test-healthy.html" width="800" height="600" frameborder="0" title="Permutation Test: Difference in Median Calories (Healthy − Not)"></iframe>
 
 ### Conclusion
 
@@ -301,7 +301,7 @@ I use RMSE as my fairness evaluation metric, consistent with the primary metric 
 
 **Significance level:** 0.05.
 
-<iframe src="fairness-permutation.html" width="100%" height="470" style="border:0;" title="Fairness Analysis: Difference in RMSE"></iframe>
+<iframe src="assets/fairness-permutation.html" width="800" height="600" frameborder="0" title="Fairness Analysis: Difference in RMSE"></iframe>
 
 ### Fairness Analysis Conclusion
 
