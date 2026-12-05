@@ -1,6 +1,6 @@
 # Reading Between the Labels: Calories in “Healthy” Recipes
 
-**Meghana Chittineni | DSC 80 Final Project**
+**Meghana Chittineni · DSC 80 Final Project**
 
 ## Introduction
 
