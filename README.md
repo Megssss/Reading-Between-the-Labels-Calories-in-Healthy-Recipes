@@ -1,3 +1,7 @@
+# Reading Between the Labels: Calories in “Healthy” Recipes
+
+**Meghana Chittineni · DSC 80 Final Project**
+
 ## Introduction
 
 When searching for recipes online, many people rely on labels like "healthy" to decide what to cook. But on Food.com, tags are chosen by the people who post recipes, not assigned by any nutritional standard. So does the "healthy" tag actually tell you anything about what you're eating?
